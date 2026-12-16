@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/dharma-malaviya/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/dharma-malaviya/Leetcode/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/dharma-malaviya/Leetcode/tree/master/0056-merge-intervals) |
+| [0078-subsets](https://github.com/dharma-malaviya/Leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/dharma-malaviya/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dharma-malaviya/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/dharma-malaviya/Leetcode/tree/master/0085-maximal-rectangle) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/dharma-malaviya/Leetcode/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/dharma-malaviya/Leetcode/tree/master/0078-subsets) |
 | [2351-first-letter-to-appear-twice](https://github.com/dharma-malaviya/Leetcode/tree/master/2351-first-letter-to-appear-twice) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/dharma-malaviya/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Stack
@@ -385,4 +387,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/dharma-malaviya/Leetcode/tree/master/0040-combination-sum-ii) |
+| [0078-subsets](https://github.com/dharma-malaviya/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
