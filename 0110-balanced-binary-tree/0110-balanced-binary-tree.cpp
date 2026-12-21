@@ -12,31 +12,21 @@
 class Solution {
 public:
 
-    int findHeight(TreeNode* root){
+    int dfsHeight(TreeNode* root){
         if(root == nullptr){
             return 0;
         }
 
-        int lh = findHeight(root->left);
-        int rh = findHeight(root->right);
+        int lh = dfsHeight(root->left);
+        int rh = dfsHeight(root->right);
 
-        return 1 + max(lh, rh);
+        if(lh == -1 || rh == -1) return -1;
+        if(abs(lh-rh) > 1) return -1;
+
+        return max(lh, rh) + 1;
     }
 
     bool isBalanced(TreeNode* root) {
-        if(root == nullptr){
-            return true;
-        }
-        int lh = findHeight(root->left);
-        int rh = findHeight(root->right);
-
-        if(abs(lh-rh) > 1) return false;
-
-        bool left = isBalanced(root->left);
-        bool right = isBalanced(root->right);
-
-        if(!left || !right) return false;
-
-        return true;
+        return dfsHeight(root) != -1;
     }
 };
